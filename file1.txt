@@ -11,3 +11,5 @@ Fiz uma alteração dentro do ficheiro.
 
 
 Atualizações efetuadas no branch NovaFeature
+
+Alterações no branch MASTER

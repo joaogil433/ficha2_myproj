@@ -1,17 +1,22 @@
+<h1>Lista de coisas</h1>
 
-
-das</>
-
->
-
-
-
-
-
-
-<ul>
+ <h2>Comidas</h2>
+ <ul>
   <li>Bolos</li>
   <li>Tostas</li>
   <li>Sandes</li>
->>>>>>> NovaFeature
-</ul>
+ </ul>
+
+ <h2>Bebidas</h2>
+ <ul>
+  <li>Coffee</li>
+  <li>Tea</li>
+  <li>Milk</li>
+ </ul
+
+ <h2>Bebidas</h2>
+ <ul>
+  <li>Coffee</li>
+  <li>Tea</li>
+  <li>Milk</li>
+ </ul>
