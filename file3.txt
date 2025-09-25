@@ -2,8 +2,10 @@ Este é o exemplo de um ficheiro de texto file3
 
 
 
+<h2>Comidas</h2>
 
-
-
-
-Adicionei linhas
+<ul>
+  <li>Bolos</li>
+  <li>Tostas</li>
+  <li>Sandes</li>
+</ul>
