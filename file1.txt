@@ -8,3 +8,6 @@ Eliminei a primeira linha e escrevi esta!
 
 
 Fiz uma alteração dentro do ficheiro.
+
+
+Atualizações efetuadas no branch NovaFeature
